@@ -3,13 +3,13 @@ Welcome to the official companion code repository for **AI Engineering Interview
 
 This repository complements the book with executable Jupyter notebooks, practical implementations, and hands-on coding exercises. It is designed to help readers deepen their technical understanding through implementation, and prepare for AI engineering interviews.
 
-Repository Structure: 
+### Repository Structure: 
 
 - [`notebooks/`](notebooks/): Chapter-specific Jupyter notebooks that provide detailed implementations, numerical experiments, and programmatic validation of key concepts
   covered in the book.
 - [`pytorch-series/`](pytorch-series/): A six-part, hands-on PyTorch series designed to strengthen implementation skills and prepare readers for technical coding interviews.
 
-How to Use This Repository
+### How to Use This Repository
 
 For the best learning experience, we recommend reading the corresponding chapter in the book before exploring its companion notebook. Readers are encouraged to execute the code, experiment with different configurations, and extend the implementations to further develop their understanding.
 
