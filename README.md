@@ -3,7 +3,7 @@ Welcome to the official companion code repository for **AI Engineering Interview
 
 This repository complements the book with executable Jupyter notebooks, practical implementations, and hands-on coding exercises. It is designed to help readers deepen their technical understanding through implementation, and prepare for AI engineering interviews.
 
-### Repository Structure: 
+### Repository Structure 
 
 - [`notebooks/`](notebooks/): Chapter-specific Jupyter notebooks that provide detailed implementations, numerical experiments, and programmatic validation of key concepts
   covered in the book.
@@ -13,23 +13,24 @@ This repository complements the book with executable Jupyter notebooks, practica
 
 For the best learning experience, we recommend reading the corresponding chapter in the book before exploring its companion notebook. Readers are encouraged to execute the code, experiment with different configurations, and extend the implementations to further develop their understanding.
 
-## Notebooks
+## Chapter Notebooks
+The following notebooks accompany the corresponding chapters in the book. Each notebook provides hands-on implementations, numerical experiments, and practical demonstrations of key technical concepts.
 
-| Chapter | Notebook | What it demonstrates |
+| Chapter | Notebook | Topics covered |
 |---|---|---|
-| 2 Pretrained Models | [`ch02_pretrained_models.ipynb`](notebooks/ch02_pretrained_models.ipynb) | Training-compute arithmetic with C ≈ 6ND, Chinchilla's ~20 tokens per parameter, deliberate overtraining, Mixtral's 46.7B total / 12.9B active parameters computed from its config, and a toy top-2 mixture-of-experts layer |
-| 3 Prompt Engineering | [`ch03_prompt_engineering.ipynb`](notebooks/ch03_prompt_engineering.ipynb) | Context-window assembly under a token budget, temperature, zero- and few-shot templates, dynamic example selection, self-consistency voting, JSON validation with retry, and prompt-injection delimiting |
-| 4 RAG and Agents | [`ch04_rag_and_agents.ipynb`](notebooks/ch04_rag_and_agents.ipynb) | Chunking (including small-to-big), BM25 from scratch, a dense retriever stand-in, hybrid retrieval with reciprocal rank fusion, reranking, recall@k/MRR/NDCG, and a mock tool-calling agent loop built on the `github.search_issues` schema |
-| 5 Evaluation | [`ch05_evaluation.ipynb`](notebooks/ch05_evaluation.ipynb) | Perplexity, BLEU, ROUGE, exact match and F1, the unbiased pass@k estimator (checked by simulation), ECE with a reliability diagram, Elo ratings, LLM-judge position bias, and n-gram contamination checks |
-| 6 Machine Learning Foundation | [`ch06_ml_foundations.ipynb`](notebooks/ch06_ml_foundations.ipynb) | The chapter's cross-entropy example with its gradient, the chain rule, momentum, Adam and AdamW written by hand and matched against `torch.optim`, warmup plus cosine schedules, gradient clipping, initialization, and KL divergence |
-| 7 Transformer Architecture | [`ch07_transformer_architecture.ipynb`](notebooks/ch07_transformer_architecture.ipynb) | Self-attention in five steps (matched against PyTorch's fused kernel), the √d_k scaling, multi-head attention and GQA, SwiGLU, RMSNorm, pre-norm vs. post-norm, sinusoidal encoding, RoPE and ALiBi, and an exact LLaMA-7B parameter count |
-| 8 Data Preparation | [`ch08_data_preparation.ipynb`](notebooks/ch08_data_preparation.ipynb) | Cleaning and PII redaction, exact and MinHash/LSH deduplication, temperature-based mixture sampling, perplexity filtering, BPE trained on the chapter's "low lower lowest" example, WordPiece, and tokenizer fertility |
-| 9 Training of Generative AI Models | [`ch09_training.ipynb`](notebooks/ch09_training.ipynb) | Packing, the data collator and label masking, FP16 underflow and loss scaling, BF16, activation checkpointing, gradient accumulation (checked against the full batch), memory per parameter, MoE load balancing, and knowledge distillation |
-| 10 Fine-Tuning | [`ch10_fine_tuning.ipynb`](notebooks/ch10_fine_tuning.ipynb) | LoRA from scratch (ΔW = BA, merge equivalence, rank sweep), adapters, prompt tuning, SFT loss masking, a small pretrain-then-LoRA run, and the QLoRA idea simulated on CPU |
-| 11 Alignment | [`ch11_alignment.ipynb`](notebooks/ch11_alignment.ipynb) | A Bradley-Terry reward model, DPO on a tiny language model (loss = log 2 at initialization), PPO's clipped objective, the KL penalty, and a Goodhart's-law reward-hacking demo |
-| 12 Reasoning Models | [`ch12_reasoning_models.ipynb`](notebooks/ch12_reasoning_models.ipynb) | A verifiable accuracy-plus-format reward, GRPO advantages and the zero-variance case, RLOO and Dr. GRPO, a toy GRPO training run, ORM vs. PRM, and inference-time scaling with majority vote and best-of-N |
-| 13 LLM Inference | [`ch13_llm_inference.ipynb`](notebooks/ch13_llm_inference.ipynb) | Prefill vs. decode cost, decoding strategies on "The cat sat on", a KV cache checked against uncached generation, KV memory arithmetic, PagedAttention, INT8/INT4 quantization, SmoothQuant, 2:4 pruning, speculative decoding (checked against the target distribution), and continuous batching |
-| 14 Long Context Modeling | [`ch14_long_context.ipynb`](notebooks/ch14_long_context.ipynb) | Measured O(n²) attention cost, sparse attention masks, low-rank and linear attention, state space model scans, FlashAttention-style tiling and ring attention (both exact), RoPE extension (positional interpolation, NTK scaling, YaRN-style), and a needle-in-a-haystack harness |
+| 2. Pretrained Models | [`View Notebook`](notebooks/ch02_pretrained_models.ipynb) | Scaling laws, training compute, Chinchilla-optimal training, overtraining, mixture-of-experts (MoE), and model parameter estimation |
+| 3. Prompt Engineering | [`View Notebook`](notebooks/ch03_prompt_engineering.ipynb) | Context-window assembly under a token budget, temperature, zero- and few-shot templates, dynamic example selection, self-consistency voting, JSON validation with retry, and prompt-injection delimiting |
+| 4. RAG and Agents | [`View Notebook`](notebooks/ch04_rag_and_agents.ipynb) | Chunking (including small-to-big), BM25 from scratch, a dense retriever stand-in, hybrid retrieval with reciprocal rank fusion, reranking, recall@k/MRR/NDCG, and a mock tool-calling agent loop built on the `github.search_issues` schema |
+| 5. Evaluation | [`View Notebook`](notebooks/ch05_evaluation.ipynb) | Perplexity, BLEU, ROUGE, exact match and F1, the unbiased pass@k estimator (checked by simulation), ECE with a reliability diagram, Elo ratings, LLM-judge position bias, and n-gram contamination checks |
+| 6. Machine Learning Foundation | [`View Notebook`](notebooks/ch06_ml_foundations.ipynb) | The chapter's cross-entropy example with its gradient, the chain rule, momentum, Adam and AdamW written by hand and matched against `torch.optim`, warmup plus cosine schedules, gradient clipping, initialization, and KL divergence |
+| 7. Transformer Architecture | [`View Notebook`](notebooks/ch07_transformer_architecture.ipynb) | Self-attention in five steps (matched against PyTorch's fused kernel), the √d_k scaling, multi-head attention and GQA, SwiGLU, RMSNorm, pre-norm vs. post-norm, sinusoidal encoding, RoPE and ALiBi, and an exact LLaMA-7B parameter count |
+| 8. Data Preparation | [`View Notebook`](notebooks/ch08_data_preparation.ipynb) | Cleaning and PII redaction, exact and MinHash/LSH deduplication, temperature-based mixture sampling, perplexity filtering, BPE trained on the chapter's "low lower lowest" example, WordPiece, and tokenizer fertility |
+| 9. Training of Generative AI Models | [`View Notebook`](notebooks/ch09_training.ipynb) | Packing, the data collator and label masking, FP16 underflow and loss scaling, BF16, activation checkpointing, gradient accumulation (checked against the full batch), memory per parameter, MoE load balancing, and knowledge distillation |
+| 10. Fine-Tuning | [`View Notebook`](notebooks/ch10_fine_tuning.ipynb) | LoRA from scratch (ΔW = BA, merge equivalence, rank sweep), adapters, prompt tuning, SFT loss masking, a small pretrain-then-LoRA run, and the QLoRA idea simulated on CPU |
+| 11. Alignment | [`View Notebook`](notebooks/ch11_alignment.ipynb) | A Bradley-Terry reward model, DPO on a tiny language model (loss = log 2 at initialization), PPO's clipped objective, the KL penalty, and a Goodhart's-law reward-hacking demo |
+| 12. Reasoning Models | [`View Notebook`](notebooks/ch12_reasoning_models.ipynb) | A verifiable accuracy-plus-format reward, GRPO advantages and the zero-variance case, RLOO and Dr. GRPO, a toy GRPO training run, ORM vs. PRM, and inference-time scaling with majority vote and best-of-N |
+| 13. LLM Inference | [`View Notebook`](notebooks/ch13_llm_inference.ipynb) | Prefill vs. decode cost, decoding strategies on "The cat sat on", a KV cache checked against uncached generation, KV memory arithmetic, PagedAttention, INT8/INT4 quantization, SmoothQuant, 2:4 pruning, speculative decoding (checked against the target distribution), and continuous batching |
+| 14. Long Context Modeling | [`View Notebook`](notebooks/ch14_long_context.ipynb) | Measured O(n²) attention cost, sparse attention masks, low-rank and linear attention, state space model scans, FlashAttention-style tiling and ring attention (both exact), RoPE extension (positional interpolation, NTK scaling, YaRN-style), and a needle-in-a-haystack harness |
 
 Chapter 1 (Hello, AI Engineering!) is conceptual and has no notebook.
 
