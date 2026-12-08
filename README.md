@@ -1,14 +1,17 @@
-# book-code
-Code examples and notebooks for the book AI Engineering Interviews.
+# AI Engineering Interviews — Companion Code
+Welcome to the official companion code repository for **AI Engineering Interviews**.
 
-The printed book keeps its code short so the explanations can breathe. This repository is where the ideas run. Each notebook follows one chapter, uses the chapter's own running examples where it can (the KV cache notebook starts from "The cat sat on", just like Chapter 13), and checks its claims with assertions: hand-written attention matches PyTorch's fused kernel, cached generation matches uncached generation, speculative decoding reproduces the target model's distribution, and so on. The notebooks don't re-teach the chapters; read the chapter first, then open the notebook to see the concepts run.
+This repository complements the book with executable Jupyter notebooks, practical implementations, and hands-on coding exercises. It is designed to help readers deepen their technical understanding through implementation, and prepare for AI engineering interviews.
 
-The PyTorch series builds one small model from scratch and is organized like a coding interview. The chapter notebooks are organized by book chapter and check each chapter's claims and arithmetic.
+Repository Structure: 
 
-The repository has two folders:
+- [`notebooks/`](notebooks/): Chapter-specific Jupyter notebooks that provide detailed implementations, numerical experiments, and programmatic validation of key concepts
+  covered in the book.
+- [`pytorch-series/`](pytorch-series/): A six-part, hands-on PyTorch series designed to strengthen implementation skills and prepare readers for technical coding interviews.
 
-- [`notebooks/`](notebooks/): one notebook per book chapter, listed below.
-- [`pytorch-series/`](pytorch-series/): the six notebooks of the companion site's PyTorch series, described after the chapter table.
+How to Use This Repository
+
+For the best learning experience, we recommend reading the corresponding chapter in the book before exploring its companion notebook. Readers are encouraged to execute the code, experiment with different configurations, and extend the implementations to further develop their understanding.
 
 ## Notebooks
 
