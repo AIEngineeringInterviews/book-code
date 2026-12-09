@@ -20,47 +20,64 @@ The following notebooks accompany the corresponding chapters in the book. Each n
 |---|---|---|
 | 2. Pretrained Models | [`View Notebook`](notebooks/ch02_pretrained_models.ipynb) | Scaling laws, training compute, Chinchilla-optimal training, overtraining, mixture-of-experts (MoE), and model parameter estimation |
 | 3. Prompt Engineering | [`View Notebook`](notebooks/ch03_prompt_engineering.ipynb) | Context-window assembly under a token budget, temperature, zero- and few-shot templates, dynamic example selection, self-consistency voting, JSON validation with retry, and prompt-injection delimiting |
-| 4. RAG and Agents | [`View Notebook`](notebooks/ch04_rag_and_agents.ipynb) | Chunking (including small-to-big), BM25 from scratch, a dense retriever stand-in, hybrid retrieval with reciprocal rank fusion, reranking, recall@k/MRR/NDCG, and a mock tool-calling agent loop built on the `github.search_issues` schema |
-| 5. Evaluation | [`View Notebook`](notebooks/ch05_evaluation.ipynb) | Perplexity, BLEU, ROUGE, exact match and F1, the unbiased pass@k estimator (checked by simulation), ECE with a reliability diagram, Elo ratings, LLM-judge position bias, and n-gram contamination checks |
-| 6. Machine Learning Foundation | [`View Notebook`](notebooks/ch06_ml_foundations.ipynb) | The chapter's cross-entropy example with its gradient, the chain rule, momentum, Adam and AdamW written by hand and matched against `torch.optim`, warmup plus cosine schedules, gradient clipping, initialization, and KL divergence |
-| 7. Transformer Architecture | [`View Notebook`](notebooks/ch07_transformer_architecture.ipynb) | Self-attention in five steps (matched against PyTorch's fused kernel), the √d_k scaling, multi-head attention and GQA, SwiGLU, RMSNorm, pre-norm vs. post-norm, sinusoidal encoding, RoPE and ALiBi, and an exact LLaMA-7B parameter count |
-| 8. Data Preparation | [`View Notebook`](notebooks/ch08_data_preparation.ipynb) | Cleaning and PII redaction, exact and MinHash/LSH deduplication, temperature-based mixture sampling, perplexity filtering, BPE trained on the chapter's "low lower lowest" example, WordPiece, and tokenizer fertility |
-| 9. Training of Generative AI Models | [`View Notebook`](notebooks/ch09_training.ipynb) | Packing, the data collator and label masking, FP16 underflow and loss scaling, BF16, activation checkpointing, gradient accumulation (checked against the full batch), memory per parameter, MoE load balancing, and knowledge distillation |
-| 10. Fine-Tuning | [`View Notebook`](notebooks/ch10_fine_tuning.ipynb) | LoRA from scratch (ΔW = BA, merge equivalence, rank sweep), adapters, prompt tuning, SFT loss masking, a small pretrain-then-LoRA run, and the QLoRA idea simulated on CPU |
-| 11. Alignment | [`View Notebook`](notebooks/ch11_alignment.ipynb) | A Bradley-Terry reward model, DPO on a tiny language model (loss = log 2 at initialization), PPO's clipped objective, the KL penalty, and a Goodhart's-law reward-hacking demo |
-| 12. Reasoning Models | [`View Notebook`](notebooks/ch12_reasoning_models.ipynb) | A verifiable accuracy-plus-format reward, GRPO advantages and the zero-variance case, RLOO and Dr. GRPO, a toy GRPO training run, ORM vs. PRM, and inference-time scaling with majority vote and best-of-N |
-| 13. LLM Inference | [`View Notebook`](notebooks/ch13_llm_inference.ipynb) | Prefill vs. decode cost, decoding strategies on "The cat sat on", a KV cache checked against uncached generation, KV memory arithmetic, PagedAttention, INT8/INT4 quantization, SmoothQuant, 2:4 pruning, speculative decoding (checked against the target distribution), and continuous batching |
-| 14. Long Context Modeling | [`View Notebook`](notebooks/ch14_long_context.ipynb) | Measured O(n²) attention cost, sparse attention masks, low-rank and linear attention, state space model scans, FlashAttention-style tiling and ring attention (both exact), RoPE extension (positional interpolation, NTK scaling, YaRN-style), and a needle-in-a-haystack harness |
+| 4. RAG and Agents | [`View Notebook`](notebooks/ch04_rag_and_agents.ipynb) | Chunking strategies, sparse and dense retrieval, BM25, hybrid retrieval, reciprocal rank fusion, reranking, retrieval metrics, and tool-calling agents |
+| 5. Evaluation | [`View Notebook`](notebooks/ch05_evaluation.ipynb) | Perplexity, BLEU, ROUGE, exact match, F1, pass@k, Elo ratings, LLM-as-a-judge, position bias, and n-gram contamination checks |
+| 6. Machine Learning Foundation | [`View Notebook`](notebooks/ch06_ml_foundations.ipynb) | Cross-entropy, backpropagation, momentum, Adam and AdamW, learning rate scheduling, gradient clipping, weight initialization, and KL divergence |
+| 7. Transformer Architecture | [`View Notebook`](notebooks/ch07_transformer_architecture.ipynb) | Self-attention, multi-head and grouped query attention, SwiGLU, RMSNorm, normalization strategies, positional encoding (RoPE, ALiBi) , and parameter estimation |
+| 8. Data Preparation | [`View Notebook`](notebooks/ch08_data_preparation.ipynb) | Cleaning and PII redaction, exact and MinHash/LSH deduplication, temperature-based mixture sampling, perplexity filtering, BPE, WordPiece, and tokenizer fertility |
+| 9. Training of Generative AI Models | [`View Notebook`](notebooks/ch09_training.ipynb) | Sequence packing, data collator and label masking, mixed precision training, activation checkpointing, gradient accumulation, memory estimation, MoE load balancing, and knowledge distillation |
+| 10. Fine-Tuning | [`View Notebook`](notebooks/ch10_fine_tuning.ipynb) | LoRA, adapters, prompt tuning, supervised fine-tuning, and QLoRA simulation on CPU |
+| 11. Alignment | [`View Notebook`](notebooks/ch11_alignment.ipynb) | A Bradley-Terry reward model, DPO, PPO's clipped objective, KL divergence, and a Goodhart's-law reward-hacking |
+| 12. Reasoning Models | [`View Notebook`](notebooks/ch12_reasoning_models.ipynb) | Verifiable rewards, GRPO advantages and the zero-variance case, RLOO and Dr. GRPO, a toy GRPO training run, ORM vs. PRM, and inference-time scaling with majority vote and best-of-N |
+| 13. LLM Inference | [`View Notebook`](notebooks/ch13_llm_inference.ipynb) | Prefill and decoding, decoding strategies, KV caching, PagedAttention, INT8/INT4 quantization, SmoothQuant, 2:4 pruning, speculative decoding, and continuous batching |
+| 14. Long Context Modeling | [`View Notebook`](notebooks/ch14_long_context.ipynb) | Attention complexity, sparse and linear attention, state space models, FlashAttention, ring attention, RoPE extension (positional interpolation, NTK scaling, YaRN-style), and a needle-in-a-haystack harness |
 
-Chapter 1 (Hello, AI Engineering!) is conceptual and has no notebook.
+Chapter 1 (Hello, AI Engineering!) introduces foundational concepts and does not have an accompanying notebook.
 
 ## PyTorch series
 
-The companion site's PyTorch series builds `MiniGPT`, a small Llama-style model, from a blank file. Each step answers a practical interview question in code, such as "How do you add a KV cache to a generation loop?" Each part has a notebook with the page's code in the same order; the page explains each step, and the notebook runs it. The notebooks for Parts 4–6 open with a "Setup: MiniGPT from Part 3" section that holds all of Part 3's code, so each one runs on its own.
+The PyTorch series is a six-part series designed to strengthen practical PyTorch skills. Throughout the series, readers progressively build MiniGPT, a small Llama-style language model, from scratch while exploring core concepts in model architecture, training, fine-tuning, inference, alignment, retrieval-augmented generation, and evaluation.
 
-| Part | Site page | Notebook |
+Each part includes a detailed tutorial and an executable Jupyter notebook. Notebooks for Parts 4–6 include the necessary model implementation from Part 3, allowing them to be executed independently.
+
+| Part | Tutorial | Notebook |
 |---|---|---|
-| 1 Fundamentals | [PyTorch Part 1](https://aiengineeringinterviews.github.io/prerequisites/pytorch-tutorial.html) | [`part1_fundamentals.ipynb`](pytorch-series/part1_fundamentals.ipynb) |
-| 2 The Math of LLMs in Code | [PyTorch Part 2](https://aiengineeringinterviews.github.io/prerequisites/pytorch-math.html) | [`part2_math.ipynb`](pytorch-series/part2_math.ipynb) |
-| 3 The Transformer in PyTorch | [PyTorch Part 3](https://aiengineeringinterviews.github.io/prerequisites/pytorch-transformer.html) | [`part3_transformer.ipynb`](pytorch-series/part3_transformer.ipynb) |
-| 4 Data and Training Loops | [PyTorch Part 4](https://aiengineeringinterviews.github.io/prerequisites/pytorch-training.html) | [`part4_training.ipynb`](pytorch-series/part4_training.ipynb) |
-| 5 Fine-Tuning and Inference | [PyTorch Part 5](https://aiengineeringinterviews.github.io/prerequisites/pytorch-finetuning-inference.html) | [`part5_finetuning_inference.ipynb`](pytorch-series/part5_finetuning_inference.ipynb) |
-| 6 Alignment, RAG, and Evaluation | [PyTorch Part 6](https://aiengineeringinterviews.github.io/prerequisites/pytorch-alignment-rag-eval.html) | [`part6_alignment_rag_eval.ipynb`](pytorch-series/part6_alignment_rag_eval.ipynb) |
+| 1 Fundamentals | [PyTorch Part 1](https://aiengineeringinterviews.github.io/prerequisites/pytorch-tutorial.html) | [`View Notebook`](pytorch-series/part1_fundamentals.ipynb) |
+| 2 The Math of LLMs in Code | [PyTorch Part 2](https://aiengineeringinterviews.github.io/prerequisites/pytorch-math.html) | [`View Notebook`](pytorch-series/part2_math.ipynb) |
+| 3 The Transformer in PyTorch | [PyTorch Part 3](https://aiengineeringinterviews.github.io/prerequisites/pytorch-transformer.html) | [`View Notebook`](pytorch-series/part3_transformer.ipynb) |
+| 4 Data and Training Loops | [PyTorch Part 4](https://aiengineeringinterviews.github.io/prerequisites/pytorch-training.html) | [`View Notebook`](pytorch-series/part4_training.ipynb) |
+| 5 Fine-Tuning and Inference | [PyTorch Part 5](https://aiengineeringinterviews.github.io/prerequisites/pytorch-finetuning-inference.html) | [`View Notebook`](pytorch-series/part5_finetuning_inference.ipynb) |
+| 6 Alignment, RAG, and Evaluation | [PyTorch Part 6](https://aiengineeringinterviews.github.io/prerequisites/pytorch-alignment-rag-eval.html) | [`View Notebook`](pytorch-series/part6_alignment_rag_eval.ipynb) |
 
-The series notebooks are generated from the site pages, so the page is the source of truth: if a notebook and its page ever disagree, the page wins.
+Note: The PyTorch notebooks are generated from the corresponding tutorials on the companion website. The online tutorials serve as the authoritative reference for the series.
 
 ## Setup
+The notebooks can be executed locally or directly in Google Colab.
+
+### Option 1: Local Installation
 
 ```bash
 git clone https://github.com/AIEngineeringInterviews/book-code.git
 cd book-code
 pip install -r requirements.txt
-jupyter notebook   # then open notebooks/ or pytorch-series/
 ```
 
-To run a notebook in Google Colab without installing anything, open `https://colab.research.google.com/github/AIEngineeringInterviews/book-code/blob/main/<folder>/<notebook>.ipynb`, replacing `<folder>` with `notebooks` or `pytorch-series` and `<notebook>` with a file name from the tables above. At the time of writing, Colab comes with PyTorch, NumPy, and Matplotlib already installed.
+Launch Jupyter Notebook:
+```bash
+jupyter notebook   # then open notebooks/ or pytorch-series/
+```
+Navigate to the notebooks/ or pytorch-series/ directory and open the desired notebook.
 
-> **Note:** All service details in this README and the notebooks (such as Colab, GitHub, or LLM APIs) are examples from the time of writing (late 2026). Prices, features, and availability change often; always check current pricing and availability with the vendor or company before making decisions.
+### Option 2: Google Colab
+The notebooks can also be executed in Google Colab without local installation.
+
+To open a notebook directly in Colab, use the following URL format:
+
+`https://colab.research.google.com/github/AIEngineeringInterviews/book-code/blob/main/<folder>/<notebook>.ipynb` 
+
+Replace <folder> with notebooks or pytorch-series and <filename> with the corresponding notebook filename, including the .ipynb extension.
+
+**Note:** All service details in this README and the notebooks (such as Colab, GitHub, or LLM APIs) are examples from the time of writing (late 2026). Prices, features, and availability change often; always check current pricing and availability with the vendor or company before making decisions.
 
 ## Everything runs on a CPU
 
